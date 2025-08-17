@@ -1,0 +1,59 @@
+2025-08-18 00:12:50 INFO  Utils:112 - [TestNG] Running:
+  H:\eclipse-workspace\OpencartV2024\master.xml
+
+2025-08-18 00:12:58 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-08-18 00:12:58 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-08-18 00:12:59 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-08-18 00:12:59 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-08-18 00:13:02 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-08-18 00:13:03 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-08-18 00:13:03 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-08-18 00:13:07 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-08-18 00:13:11 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-08-18 00:14:48 INFO  Utils:112 - [TestNG] Running:
+  H:\eclipse-workspace\OpencartV2024\master.xml
+
+2025-08-18 00:14:53 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-08-18 00:14:54 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-08-18 00:14:55 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-08-18 00:14:55 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-08-18 00:14:58 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-08-18 00:14:58 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-08-18 00:14:58 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-08-18 00:15:03 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-08-18 00:15:07 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-08-18 00:15:15 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:15:27 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:15:33 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:15:33 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:15:40 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:15:40 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:15:55 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:15:55 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:16:00 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:16:00 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:16:15 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:17:56 INFO  Utils:112 - [TestNG] Running:
+  H:\eclipse-workspace\OpencartV2024\master.xml
+
+2025-08-18 00:18:02 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-08-18 00:18:02 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-08-18 00:18:03 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-08-18 00:18:03 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-08-18 00:18:06 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-08-18 00:18:06 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-08-18 00:18:06 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-08-18 00:18:10 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-08-18 00:18:13 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-08-18 00:18:21 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:18:27 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:18:27 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:18:33 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:18:33 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:18:39 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:18:39 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:18:55 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:18:55 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:19:01 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
+2025-08-18 00:19:01 INFO  TC003_LoginDDT:26 - ***** stating TC_003_LoginDDT ******
+2025-08-18 00:19:16 INFO  TC003_LoginDDT:79 - ***** Finished TC_003_LoginDDT ******
